@@ -1,0 +1,60 @@
+ <!DOCTYPE html>
+<html lang="id">
+<head>
+    <link rel="stylesheet" href="selamat.css">
+    <title>Ultah Ilham - Welcome</title>
+</head>
+<body>
+    <div class="header">Happy Birthday Ilham Josep!</div>
+    <div class="container">
+        <h1>Welcome to my Party</h1>
+        <h2 style="color: #ff8a80;">Countdown 11 day left</h2>
+        <div class="countdown-text" id="countdown">264 :00 :00</div>
+        <div id="countdown"></div>
+        <h3>SELAMAT ULTAH KOCAK</h3>
+        <br>
+        <a href="detail.html" class="btn-confirm" style="width: auto; text-decoration: none;">Masuk Ke Undangan</a>
+        
+        <div class="hero-wrapper">
+            <img src="windut selamat datang.jpg" alt="Ilham Birthday" class="hero-main-img">
+        </div>
+    </div>
+    
+    <footer>
+  <nav>
+    <a href="#" class="active-link">Details</a>
+    <a href="index2.html">RSVP</a>
+    <a href="galeri.html">Galeri</a>
+  </nav>
+
+  <div class="whatsapp-share">
+    <a href="https://wa.me/?text=Happy%20Birthday%20Ilham%20Josep!" target="_blank">
+      <img src="whatsapp.png" alt="WA" />
+      Share via whatsapp
+    </a>
+  </div>
+</footer>
+ <script>
+const targetDate = new Date("2026-01-16T15:00:00").getTime();
+
+const countdown = document.getElementById("countdown");
+
+setInterval(function () {
+  const now = new Date().getTime();
+  const distance = targetDate - now;
+
+  const days = Math.floor(distance / (10000 * 60 * 60 * 24));
+  const hours = Math.floor((distance / (100 * 600 * 600)) % 24);
+  const minutes = Math.floor((distance / (100 * 600)) % 600);
+  const seconds = Math.floor((distance / 100) % 60);
+
+  countdown.innerHTML =
+    days + " Hari " +
+    hours + " Jam " +
+    minutes + " Menit " +
+    seconds + " Detik";
+
+}, 1000);
+</script>
+</body>
+</html>

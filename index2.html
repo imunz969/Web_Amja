@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Birthday Invitation - Ilham Josep</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <div id="page1" class="container">
+    <header>
+      <h1>Happy Birthday Ilham Josep!</h1>
+    </header>
+
+    <main>
+      <form id="rsvpForm">
+        <h2>Will You Celebrate with us?</h2>
+        <input type="text" placeholder="Full name" required />
+
+        <div class="options">
+          <label>
+            <input type="radio" name="attendance" value="yes" required />
+            <span class="yes">Yeah! I'LL BE THERE</span>
+          </label>
+          <label>
+            <input type="radio" name="attendance" value="no" />
+            <span class="no">Sorry, can't make it</span>
+          </label>
+        </div>
+
+        <textarea placeholder="Got any notes"></textarea>
+
+        <button type="submit">CONFIRM PRESENCE</button>
+      </form>
+    </main>
+
+    <footer>
+      <nav>
+        <a href="detail.html">Details</a>
+        <a href="index2.html">RSVP</a>
+        <a href="galeri.html">Galeri</a>
+      </nav>
+      <div class="whatsapp-share">
+        <a href="https://wa.me/?text=Happy%20Birthday%20Ilham%20Josep!" target="_blank" rel="noopener noreferrer">
+          <img src="whatsapp.png" alt="WA" />
+          Share via whatsapp
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <div id="page2" class="container thanks-page" style="display: none;">
+    <header>
+      <h1>Happy Birthday Ilham Josep!</h1>
+    </header>
+
+    <main class="main-thanks">
+      <div class="overlay">
+        <h2>Thanks for Submit</h2>
+        <div class="checkmark">✔</div>
+        <p>I appreciate it</p>
+        <button onclick="location.reload()" class="btn-back">BACK TO HOME</button>
+      </div>
+    </main>
+
+    <footer class="footer-thanks">
+      <nav>
+        <a href="detail.html">Details</a>
+        <a href="index2.html">RSVP</a>
+        <a href="galeri.html">Galeri</a>
+      </nav>
+      <div class="whatsapp-share">
+        <a href="https://wa.me/?text=Happy%20Birthday%20Ilham%20Josep!" target="_blank">
+          <img src="whatsapp.png" alt="WA" />
+          Share via whatsapp
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Script untuk pindah halaman tanpa ganti file
+    const form = document.getElementById('rsvpForm');
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Mencegah reload halaman
+      page1.style.display = 'none'; // Sembunyikan halaman 1
+      page2.style.display = 'flex'; // Tampilkan halaman 2
+    });
+  </script>
+
+</body>
+</html>

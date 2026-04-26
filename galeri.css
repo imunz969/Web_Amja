@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: 'Changa One', cursive, Arial, sans-serif;
+  color: white;
+}
+
+/* HEADER (JANGAN DIUBAH STYLE) */
+header {
+  background-color: #f75f87;
+  text-align: center;
+  padding: 15px 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+/* MAIN */
+main {
+  max-width: 400px;
+  margin: auto;
+  height: 75vh;
+  position: relative;
+  background: linear-gradient(to bottom, #7b1fa2, #9c27b0);
+  overflow: hidden;
+}
+
+/* PANAH */
+.back-arrow {
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  font-size: 2rem;
+  color: #4a7adb;
+  cursor: pointer;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin-top: 40px;
+  position: relative;
+}
+
+.title h2 {
+  color: yellow;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.title h3 {
+  margin: 5px 0;
+  font-size: 1.5rem;
+}
+
+/* GARIS */
+.line {
+  position: absolute;
+  top: 70px;
+  width: 100px;
+  height: 2px;
+  background: black;
+}
+
+.line.left {
+  left: 20px;
+}
+
+.line.right {
+  right: 20px;
+}
+
+/* GALLERY */
+.gallery {
+  position: relative;
+  margin-top: 50px;
+  height: 300px;
+}
+
+/* FOTO */
+.img {
+  position: absolute;
+  width: 120px;
+  border-radius: 10px;
+}
+
+/* POSISI & ROTASI */
+.img.left {
+  left: 10px;
+  transform: rotate(-15deg);
+}
+
+.img.center {
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+.img.right {
+  right: 10px;
+  transform: rotate(15deg);
+}
+
+/* FOOTER (SAMA) */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 420px;
+  background-color: #f75f87;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer nav {
+  display: flex;
+  gap: 20px;
+}
+
+footer nav a {
+  color: white;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+footer nav a.active-link {
+  border-bottom: 2px solid white;
+}
+
+.whatsapp-share a {
+  background-color: #4caf50;
+  color: white;
+  text-decoration: none;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+}
+.whatsapp-share img {
+    width: 20px;
+    height: 20px;
+}

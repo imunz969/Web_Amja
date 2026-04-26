@@ -1,0 +1,217 @@
+/* Global settings */
+* {
+  box-sizing: border-box;
+  font-family: 'Baloo 2', cursive;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+}
+
+/* Base Container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Page 1 Specific Background */
+#page1 {
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+              url('windut hytam.jpg') center center/cover no-repeat;
+}
+
+/* Page 2 Specific Background */
+#page2 {
+  background: #f06292; /* Warna dasar page 2 */
+}
+
+/* Header Styles */
+header {
+  background-color: #f64789;
+  text-align: center;
+  padding: 15px 0;
+}
+
+header h1 {
+  color: white;
+  font-size: 2rem;
+  letter-spacing: 0.05em;
+}
+
+/* Main Content */
+main {
+  padding: 20px;
+  text-align: center;
+  color: white;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Form Styles */
+form {
+  max-width: 450px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+main h2 {
+  margin-bottom: 20px;
+  font-weight: 400;
+  font-size: 1.8rem;
+}
+
+input[type="text"], textarea {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+  height: 50px;
+}
+
+/* Radio Options */
+.options {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.options label {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.options input[type="radio"] {
+  display: none;
+}
+
+.yes, .no {
+  padding: 5px 12px;
+  border-radius: 6px;
+  opacity: 0.6;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.yes { background-color: #e9e62c; color: #333; }
+.no { background-color: #24a9e1; color: white; }
+
+.options input[type="radio"]:checked + span {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/* Buttons */
+button[type="submit"], .btn-back {
+  background-color: #bf21cd;
+  color: white;
+  border: none;
+  padding: 14px 0;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+  width: 100%;
+  max-width: 450px;
+  cursor: pointer;
+  margin: 10px auto;
+}
+
+.btn-back {
+  background-color: purple;
+  padding: 10px 40px;
+  width: auto;
+  border-radius: 20px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Page 2 (Thanks) Layout Override */
+.main-thanks {
+  background: url('wimdut wleee.jpg') center/cover no-repeat;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+}
+
+.checkmark {
+  width: 100px;
+  height: 100px;
+  background: green;
+  border-radius: 50%;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px auto;
+  color: white;
+}
+
+/* FOOTER (TIDAK DIUBAH STYLE UTAMA) */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 420px;
+    background-color: #f75f87;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.1rem;
+    box-shadow: 0 -3px 5px rgba(0,0,0,0.5);
+}
+
+footer nav {
+    display: flex;
+    gap: 20px;
+    flex-grow: 1;
+}
+
+footer nav a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+footer nav a.active-link {
+    border-bottom: 2px solid white;
+}
+
+.whatsapp-share a {
+  background-color: #4caf50;
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.whatsapp-share img {
+  width: 20px;
+  margin-right: 8px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  footer { justify-content: center; gap: 10px; }
+}

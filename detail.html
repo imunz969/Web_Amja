@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Happy Birthday Ilham Josep</title>
+    <link rel="stylesheet" href="detail.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<header>
+    <h1>Happy Birthday Ilham Josep!</h1>
+</header>
+
+<main>
+
+    <div class="event-header">
+        <div class="arrow">&#8592;</div>
+        <div class="event-title">Event Details</div>
+    </div>
+
+    <section class="event-details">
+
+        <!-- Background Image -->
+        <div class="profile-background">
+            <img src="windut nyengir.png" alt="Ilham Josep" />
+            <div class="overlay"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="details-content">
+
+
+
+            <div class="details-text">
+                <p><strong>Date</strong> : 16 January</p>
+                <p><strong>time</strong> : 3:00 PM WIB</p>
+                <p><strong>Address</strong> : JL.A Nugrah no. 4 RT 04 RW 05 (Ilham House)</p>
+            </div>
+
+            <div class="map-container">
+                <img src="map.jpg" class="map" />
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <nav>
+        <a href="#" class="active-link">Details</a>
+        <a href="index2.html">RSVP</a>
+        <a href="galeri.html">Galeri</a>
+    </nav>
+        <div class="whatsapp-share">
+        <a href="https://wa.me/?text=Happy%20Birthday%20Ilham%20Josep!" target="_blank">
+          <img src="whatsapp.png" alt="WA" />
+             Share via whatsapp
+        </a>
+</footer>
+ <script>
+    // Script untuk pindah halaman tanpa ganti file
+    const form = document.getElementById('rsvpForm');
+    const page1 = document.getElementById('page1');
+    const page2 = document.getElementById('page2');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Mencegah reload halaman
+      page1.style.display = 'none'; // Sembunyikan halaman 1
+      page2.style.display = 'flex'; // Tampilkan halaman 2
+    });
+  </script>
+
+</body>
+</html>
